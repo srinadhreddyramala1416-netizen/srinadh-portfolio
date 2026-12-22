@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://srinadhreddyramala1416-netizen.github.io/srinadh-portfolio/sitemap.xml
