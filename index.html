@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramala Srinadh Reddy | Computer Science Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Ramala Srinadh Reddy — B.Tech Computer Science undergraduate at Siddharth Institution of Engineering and Technology, Python Programming Intern, and frontend web development learner skilled in C, Python, Java (basics), HTML, CSS, and SQL."
+  />
+  <meta
+    name="keywords"
+    content="Ramala Srinadh Reddy, Computer Science Portfolio, Python Programming Intern, HTML, CSS, Python, C, SQL, Java, Siddharth Institution of Engineering and Technology"
+  />
+  <meta name="author" content="Ramala Srinadh Reddy" />
+  <meta name="theme-color" content="#050816" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ramala Srinadh Reddy | Computer Science Portfolio" />
+  <meta
+    property="og:description"
+    content="B.Tech Computer Science undergraduate skilled in C, Python, basics of Java, HTML, CSS, and SQL. Python Programming Intern at Edunoverse Tech Solutions."
+  />
+  <meta property="og:image" content="profile.webp.webp" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ramala Srinadh Reddy | Computer Science Portfolio" />
+  <meta
+    name="twitter:description"
+    content="B.Tech Computer Science undergraduate skilled in C, Python, basics of Java, HTML, CSS, and SQL."
+  />
+  <meta name="twitter:image" content="profile.webp.webp" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='50%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050816'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='url(%23g)'%3ESR%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ramala Srinadh Reddy",
+      "email": "mailto:srinadhreddyramala1416@gmail.com",
+      "telephone": "+919989551421",
+      "url": "https://github.com/srinadhreddyramala1416-netizen",
+      "image": "profile.webp.webp",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Siddharth Institution of Engineering and Technology",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Puttur",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        }
+      },
+      "knowsAbout": ["C", "Python", "Java", "HTML", "CSS", "SQL"],
+      "sameAs": [
+        "https://www.linkedin.com/in/srinadh-reddy-3861a2337",
+        "https://github.com/srinadhreddyramala1416-netizen"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Ramala Srinadh Reddy — Home">
+        <span class="brand-mark">SR</span>
+        <span class="brand-text">Srinadh<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a
+          href="Srinadh_Resume_SinglePage%20(1).docx"
+          download="Ramala_Srinadh_Reddy_Resume.docx"
+          class="btn btn-sm btn-outline nav-cta"
+        >
+          Resume
+        </a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech CS Undergraduate · 2023 – 2027</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <br />
+            <span class="gradient-text">Ramala Srinadh Reddy</span>
+          </h1>
+
+          <p class="hero-role" aria-live="polite">
+            <span class="role-prefix">&gt;</span>
+            <span id="typedRole">Computer Science Undergraduate</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-lead">
+            Motivated and detail-oriented undergraduate student pursuing a Bachelor of Technology,
+            with a strong foundation in C, Python, and basics of Java, HTML, and CSS — building
+            clean web interfaces and practical software solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a
+              href="Srinadh_Resume_SinglePage%20(1).docx"
+              download="Ramala_Srinadh_Reddy_Resume.docx"
+              class="btn btn-outline"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Links">
+            <a
+              href="https://www.linkedin.com/in/srinadh-reddy-3861a2337"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="LinkedIn profile"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="https://github.com/srinadhreddyramala1416-netizen"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="GitHub profile"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="mailto:srinadhreddyramala1416@gmail.com"
+              class="social-pill"
+              aria-label="Send email to Ramala Srinadh Reddy"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="portrait-ring ring-outer" aria-hidden="true"></div>
+            <div class="portrait-ring ring-inner" aria-hidden="true"></div>
+            <div class="portrait-glow" aria-hidden="true"></div>
+
+            <div class="portrait-frame">
+              <img
+                src="profile.webp.webp"
+                alt="Portrait photo of Ramala Srinadh Reddy"
+                class="portrait-img"
+                width="360"
+                height="440"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+
+            <div class="float-chip chip-top">
+              <span class="chip-dot blue" aria-hidden="true"></span>
+              <span>B.Tech CS · 7.36 CGPA</span>
+            </div>
+            <div class="float-chip chip-bottom">
+              <span class="chip-dot purple" aria-hidden="true"></span>
+              <span>Python Intern · Edunoverse</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Factual Snapshot Strip -->
+      <div class="container">
+        <div class="stats-strip glass-card reveal" aria-label="Resume Highlights">
+          <div class="stat-item">
+            <span class="stat-value gradient-text">2023–2027</span>
+            <span class="stat-label">B.Tech Computer Science</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value gradient-text">7.36</span>
+            <span class="stat-label">B.Tech CGPA</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value gradient-text">9.22</span>
+            <span class="stat-label">Intermediate CGPA</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value gradient-text">4</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value gradient-text">2</span>
+            <span class="stat-label">Academic Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 · About Me</span>
+          <h2 class="section-title">Profile &amp; <span class="gradient-text">Objective</span></h2>
+          <p class="section-subtitle">
+            Grounded in core programming fundamentals and focused on steady growth in web development.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card spotlight-card about-main reveal">
+            <h3 class="card-heading">Who I Am</h3>
+            <p class="about-text">
+              I am <strong>Ramala Srinadh Reddy</strong>, a motivated and detail-oriented
+              undergraduate student pursuing a <strong>Bachelor of Technology in Computer Science</strong>
+              at <strong>Siddharth Institution of Engineering and Technology</strong>, Puttur, Andhra Pradesh.
+            </p>
+            <p class="about-text">
+              I have a strong foundation in <strong>C</strong>, <strong>Python</strong>, and the basics
+              of <strong>Java</strong>, <strong>HTML</strong>, and <strong>CSS</strong>, along with
+              <strong>SQL</strong> database fundamentals. I possess a proven ability to learn quickly and
+              adapt to new challenges, with growing knowledge of frontend web development.
+            </p>
+
+            <dl class="profile-meta">
+              <div class="meta-item">
+                <dt>Degree</dt>
+                <dd>B.Tech in Computer Science (2023 – 2027)</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Institution</dt>
+                <dd>Siddharth Institution of Engineering and Technology, Puttur</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Email</dt>
+                <dd><a href="mailto:srinadhreddyramala1416@gmail.com">srinadhreddyramala1416@gmail.com</a></dd>
+              </div>
+              <div class="meta-item">
+                <dt>Phone</dt>
+                <dd><a href="tel:+919989551421">+91 9989551421</a></dd>
+              </div>
+            </dl>
+          </article>
+
+          <div class="about-side">
+            <article class="glass-card spotlight-card info-mini-card reveal">
+              <div class="mini-card-head">
+                <span class="mini-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </span>
+                <h3>Strengths</h3>
+              </div>
+              <div class="tag-group">
+                <span class="tag">Good Communication</span>
+                <span class="tag">Team Work</span>
+                <span class="tag">Quick Learner</span>
+              </div>
+            </article>
+
+            <article class="glass-card spotlight-card info-mini-card reveal">
+              <div class="mini-card-head">
+                <span class="mini-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </span>
+                <h3>Languages Known</h3>
+              </div>
+              <div class="tag-group">
+                <span class="tag">English</span>
+                <span class="tag">Telugu</span>
+                <span class="tag">Hindi</span>
+              </div>
+            </article>
+
+            <article class="glass-card spotlight-card info-mini-card reveal">
+              <div class="mini-card-head">
+                <span class="mini-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <h3>Hobbies</h3>
+              </div>
+              <div class="tag-group">
+                <span class="tag">Coding Challenges</span>
+                <span class="tag">Exploring New Technologies</span>
+                <span class="tag">Reading Tech Blogs</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 · Education</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+          <p class="section-subtitle">
+            Consistent academic progression across Computer Science, Intermediate, and Secondary education.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card spotlight-card timeline-card">
+              <div class="timeline-top">
+                <span class="period-badge">2023 – 2027</span>
+                <span class="score-badge">CGPA: 7.36</span>
+              </div>
+              <h3>Bachelor of Technology in Computer Science</h3>
+              <p class="institution">Siddharth Institution of Engineering and Technology</p>
+              <p class="location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Puttur, Andhra Pradesh</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card spotlight-card timeline-card">
+              <div class="timeline-top">
+                <span class="period-badge">2021 – 2023</span>
+                <span class="score-badge">CGPA: 9.22</span>
+              </div>
+              <h3>Board of Intermediate Education</h3>
+              <p class="institution">Jagans Junior College</p>
+              <p class="location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Nellore, Andhra Pradesh</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card spotlight-card timeline-card">
+              <div class="timeline-top">
+                <span class="period-badge">2020 – 2021</span>
+                <span class="score-badge">CGPA: 9.3</span>
+              </div>
+              <h3>Board of Secondary Education</h3>
+              <p class="institution">Zilla Praja Parishath High School</p>
+              <p class="location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Jaladanki, Andhra Pradesh</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 · Technical Skills</span>
+          <h2 class="section-title">Tools &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">
+            Core programming languages, frontend web technologies, and database fundamentals from my resume.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Skills</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="languages">Programming Languages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web Technologies</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="database">Database</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="glass-card spotlight-card skill-card reveal" data-category="languages">
+            <div class="skill-icon blue-glow" aria-hidden="true">
+              <span class="mono-glyph">C</span>
+            </div>
+            <div class="skill-body">
+              <span class="skill-category">Programming Language</span>
+              <h3>C</h3>
+              <p>Structured programming fundamentals, logic building, and problem solving.</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card skill-card reveal" data-category="languages">
+            <div class="skill-icon indigo-glow" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+                <line x1="14" y1="4" x2="10" y2="20"></line>
+              </svg>
+            </div>
+            <div class="skill-body">
+              <span class="skill-category">Programming Language</span>
+              <h3>Python</h3>
+              <p>Core Python concepts, data structures, clean code, and practical application work.</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card skill-card reveal" data-category="languages">
+            <div class="skill-icon purple-glow" aria-hidden="true">
+              <span class="mono-glyph">Jv</span>
+            </div>
+            <div class="skill-body">
+              <span class="skill-category">Programming Language · Basics</span>
+              <h3>Java <span class="skill-note">Basics</span></h3>
+              <p>Foundational understanding of Java syntax and core programming concepts.</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card skill-card reveal" data-category="web">
+            <div class="skill-icon blue-glow" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+              </svg>
+            </div>
+            <div class="skill-body">
+              <span class="skill-category">Web Technology</span>
+              <h3>HTML</h3>
+              <p>Semantic page structure, accessible markup, and clean content organization.</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card skill-card reveal" data-category="web">
+            <div class="skill-icon purple-glow" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <div class="skill-body">
+              <span class="skill-category">Web Technology</span>
+              <h3>CSS</h3>
+              <p>Responsive layouts, user-friendly styling, and multi-screen page design.</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card skill-card reveal" data-category="database">
+            <div class="skill-icon indigo-glow" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <div class="skill-body">
+              <span class="skill-category">Database</span>
+              <h3>SQL</h3>
+              <p>Relational database concepts and structured query language fundamentals.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 · Internship</span>
+          <h2 class="section-title">Practical <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">
+            Hands-on internship experience strengthening core Python programming and problem-solving skills.
+          </p>
+        </div>
+
+        <article class="glass-card spotlight-card internship-card reveal">
+          <div class="internship-accent" aria-hidden="true"></div>
+          <div class="internship-head">
+            <div class="internship-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="role-label">Internship</span>
+              <h3>Python Programming Intern</h3>
+              <p class="company-name">Edunoverse Tech Solutions</p>
+            </div>
+            <span class="cert-linked-badge">Certified</span>
+          </div>
+
+          <ul class="detail-list">
+            <li>
+              Completed a hands-on Python programming internship focused on core programming
+              concepts, problem-solving, and practical application development.
+            </li>
+            <li>
+              Gained experience writing clean, efficient code.
+            </li>
+            <li>
+              Strengthened understanding of Python fundamentals, data structures, and logic
+              building through guided project work.
+            </li>
+          </ul>
+
+          <div class="tag-group internship-tags">
+            <span class="tag tag-accent">Python</span>
+            <span class="tag">Data Structures</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Logic Building</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 · Projects &amp; Academic Works</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Front-end web projects built with clean HTML and CSS layouts, designed for usability across screen sizes.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Quiz Website -->
+          <article class="glass-card spotlight-card project-card reveal">
+            <div class="project-preview preview-quiz" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-quiz-body">
+                  <div class="mock-line w-60"></div>
+                  <div class="mock-option active"></div>
+                  <div class="mock-option"></div>
+                  <div class="mock-option"></div>
+                  <div class="mock-score-pill">Score Tracker</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tech">
+                <span class="tech-chip">HTML</span>
+                <span class="tech-chip">CSS</span>
+              </div>
+              <h3>Quiz Website</h3>
+              <ul class="detail-list compact">
+                <li>
+                  Built an interactive quiz website using HTML and CSS with a clean,
+                  user-friendly interface.
+                </li>
+                <li>
+                  Implemented multiple-choice questions, score tracking, and responsive
+                  page layout.
+                </li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/srinadhreddyramala1416-netizen"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                  <span>Visit GitHub Profile</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: E-Commerce Website -->
+          <article class="glass-card spotlight-card project-card reveal">
+            <div class="project-preview preview-ecom" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-ecom-body">
+                  <div class="mock-prod-grid">
+                    <div class="mock-prod-card"></div>
+                    <div class="mock-prod-card"></div>
+                    <div class="mock-prod-card"></div>
+                  </div>
+                  <div class="mock-cart-bar">
+                    <span>Shopping Cart Layout</span>
+                    <span class="mock-cart-dot"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tech">
+                <span class="tech-chip">HTML</span>
+                <span class="tech-chip">CSS</span>
+              </div>
+              <h3>E-Commerce Website</h3>
+              <ul class="detail-list compact">
+                <li>
+                  Designed and developed a front-end e-commerce website using HTML and CSS.
+                </li>
+                <li>
+                  Created product listing pages, a shopping cart layout, and a responsive
+                  design for multiple screen sizes.
+                </li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/srinadhreddyramala1416-netizen"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                  <span>Visit GitHub Profile</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 · Certifications</span>
+          <h2 class="section-title">Verified <span class="gradient-text">Credentials</span></h2>
+          <p class="section-subtitle">
+            Courses, skill development programs, and technical workshops completed.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass-card spotlight-card cert-card reveal">
+            <div class="cert-icon blue-glow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="cert-index">01</span>
+              <h3>Python Programming Skill Development</h3>
+              <p class="cert-issuer">Takeoff Edu Group</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card cert-card reveal">
+            <div class="cert-icon purple-glow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="cert-index">02</span>
+              <h3>Full Stack Development Skill Advanced</h3>
+              <p class="cert-issuer">Orion Grid</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card cert-card reveal">
+            <div class="cert-icon indigo-glow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="cert-index">03</span>
+              <h3>Tech Duo Wars and AI Workshop Certificate</h3>
+              <p class="cert-issuer">GeeksforGeeks</p>
+            </div>
+          </article>
+
+          <article class="glass-card spotlight-card cert-card reveal">
+            <div class="cert-icon blue-glow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="cert-index">04</span>
+              <h3>Python Programming Certificate</h3>
+              <p class="cert-issuer">Edunoverse Tech Solutions</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 · Contact</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-subtitle">
+            Open to internship opportunities, collaborations, and connecting with fellow developers.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <article class="glass-card spotlight-card contact-item reveal">
+              <div class="contact-icon blue-glow" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Email</span>
+                <a href="mailto:srinadhreddyramala1416@gmail.com" class="contact-value">
+                  srinadhreddyramala1416@gmail.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="srinadhreddyramala1416@gmail.com"
+                data-label="Email"
+                aria-label="Copy email address"
+              >
+                Copy
+              </button>
+            </article>
+
+            <article class="glass-card spotlight-card contact-item reveal">
+              <div class="contact-icon purple-glow" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919989551421" class="contact-value">+91 9989551421</a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="+91 9989551421"
+                data-label="Phone number"
+                aria-label="Copy phone number"
+              >
+                Copy
+              </button>
+            </article>
+
+            <a
+              href="https://www.linkedin.com/in/srinadh-reddy-3861a2337"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card spotlight-card contact-item contact-link-card reveal"
+            >
+              <div class="contact-icon blue-glow" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/srinadh-reddy-3861a2337</span>
+              </div>
+              <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="https://github.com/srinadhreddyramala1416-netizen"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card spotlight-card contact-item contact-link-card reveal"
+            >
+              <div class="contact-icon purple-glow" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/srinadhreddyramala1416-netizen</span>
+              </div>
+              <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <form class="glass-card spotlight-card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <p class="form-note">
+              Submitting opens your default email client pre-addressed to
+              <span>srinadhreddyramala1416@gmail.com</span>.
+            </p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Your Email</label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input
+                type="text"
+                id="messageSubject"
+                name="subject"
+                placeholder="Internship / Collaboration / Hello"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="messageBody">Message</label>
+              <textarea
+                id="messageBody"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Compose Email</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-mark">SR</span>
+        <div>
+          <p class="footer-name">Ramala Srinadh Reddy</p>
+          <p class="footer-copy">© <span id="currentYear">2026</span> Ramala Srinadh Reddy. Built with HTML, CSS &amp; JavaScript.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
